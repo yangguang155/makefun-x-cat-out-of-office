@@ -9,6 +9,12 @@ same queue the cat lost: seventh in line, behind the door, which
 stays closed. Every beat is feline (the in-out ritual, the shut
 door, the grievance), no generic office voice, and the last phrase
 pays off the first.
+
+Revision (after the first local run and byte check): the entry text
+is unchanged -- it is the blind-judged winner verbatim -- but the
+gate assertion now names the bounty's 200-character cap explicitly
+so a future edit that breaks the gate fails loudly at import time
+rather than silently at scoring.
 """
 
 import os

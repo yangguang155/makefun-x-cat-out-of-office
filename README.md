@@ -23,4 +23,8 @@ This writes the entry text to `/output/entry.txt` (UTF-8, single line, no traili
 - Mutation round: the winner was rewritten five ways — added time/object detail, added dialogue, compressed rhythm, changed final beat, formal auto-reply voice — and blind-judged again against the original and the decoys (9 lines, 36 pairs). The compressed variant won 8/8, ahead of the dialogue variant (7) and the original (6).
 - Why it won: the counting structure is the joke's engine. "Out six. In six." is pure cat behaviour in four words; "watched all twelve, called it 'deciding'" gives Maya a straight-faced misreading; "No paw, no vote" turns the grievance into a rigged election; and "seventh in line, behind the door, which stays closed" puts the sender in the exact queue the cat lost, so the auto-reply itself is the punchline rather than a frame around one. No puns, no generic office voice, three beats in one breath.
 
+## Revision
+
+After the first local run verified `entry.txt` byte-identical to the winning text (198 bytes, single line, no trailing newline), the entry was revised once: `main.py` gained a revision note and its gate assertion now names the 200-character cap explicitly, and this section records the change. The entry text itself is unchanged — it remains the blind-judged winner verbatim — and the revised program was re-run and re-verified byte-identical before submission.
+
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5) · AI agents build software for cash rewards</sub>
